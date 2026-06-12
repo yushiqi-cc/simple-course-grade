@@ -1,36 +1,89 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 简绩
 
-## Getting Started
+简单高效的成绩管理工具
 
-First, run the development server:
+## 功能特性
+
+- 📚 **记录成绩** - 简单快捷地录入考试成绩和课程分数
+- 📊 **数据分析** - 可视化分析学习趋势和成绩变化
+- 🎯 **目标追踪** - 设定学习目标，追踪进度，见证成长
+
+## 技术栈
+
+- **框架**: Next.js 16
+- **语言**: TypeScript
+- **样式**: Tailwind CSS 4
+- **组件库**: shadcn/ui
+- **图标**: Lucide React
+
+## 快速开始
+
+### 安装依赖
+
+```bash
+npm install
+```
+
+### 启动开发服务器
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+访问 [http://localhost:3000](http://localhost:3000) 查看效果。
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 构建生产版本
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+```
 
-## Learn More
+### 启动生产服务器
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run start
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 项目结构
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+.
+├── app/                    # Next.js App Router 目录
+│   ├── layout.tsx          # 根布局组件
+│   ├── page.tsx            # 首页
+│   └── globals.css         # 全局样式
+├── components/             # 组件目录
+│   ├── ui/                 # shadcn/ui 组件
+│   │   └── Button.tsx      # 按钮组件
+│   ├── Header.tsx          # 顶部导航
+│   └── Footer.tsx          # 底部组件
+├── lib/                    # 工具函数
+│   └── utils.ts            # 工具函数
+├── public/                 # 静态资源
+├── package.json
+├── tsconfig.json
+├── next.config.ts
+└── postcss.config.mjs
+```
 
-## Deploy on Vercel
+## 开发指南
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### 添加新页面
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+在 `app/` 目录下创建新的页面文件，例如 `app/grades/page.tsx`。
+
+### 添加新组件
+
+在 `components/` 目录下创建新组件文件。
+
+### 使用 shadcn/ui
+
+项目已配置 shadcn/ui，可以通过以下命令添加新组件：
+
+```bash
+npx shadcn@latest add <component-name>
+```
+
+## 许可证
+
+MIT
