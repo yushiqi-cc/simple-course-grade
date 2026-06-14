@@ -1,36 +1,30 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 基于AI辅助开发的Next.js课程实战
 
-## Getting Started
+> 本项目是目标项目[简绩](https://jj.yushiqi.cc)的开发实践。
 
-First, run the development server:
+## 课程信息
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **课程名称**: 基于AI辅助开发的Next.js课程实战
+- **当更新到**: 第1课 / 共21课
+- **当前分支**: `lesson/01`
+- **课程状态**: ✅ 第1课已完成，其他课时持续更新中...
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 部署地址
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| 分支 | 部署地址 |
+|------|----------|
+| 主分支 (main) | https://grade.course.yushiqi.cc/ |
+| lesson/01 (当前) | https://grade-01.course.yushiqi.cc/ |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+> 后续课时分支命名为 `lesson/编号`，部署地址为 `grade-编号.course.yushiqi.cc/`
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 课程地址
+本课程首发在公众号“IT行业指北”，扫码关注获取课程更新。
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+![img](./public/qrcode.jpg)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 许可证
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT
